@@ -3,20 +3,19 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "fynshyt",
-  description:
-    "fynshyt — a brutalist, no-nonsense corner of the web. One button, infinite surprises.",
+  description: "fynshyt",
   applicationName: "fynshyt",
   authors: [{ name: "fynshyt" }],
-  keywords: ["fynshyt", "brutalist", "surprise", "random"],
+  keywords: ["fynshyt"],
   openGraph: {
     title: "fynshyt",
-    description: "One yellow page. One orange brutalist button. Infinite surprises.",
+    description: "fynshyt",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title: "fynshyt",
-    description: "One yellow page. One orange brutalist button. Infinite surprises.",
+    description: "fynshyt",
   },
 };
 
